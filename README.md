@@ -13,7 +13,7 @@ This is a full-stack SaaS Edtech platform built with Next.js and Node.js.
 ## Tech Stack
 - Frontend: Next.js, React
 - Backend: Node.js, Express
-- Database: MongoDB (or your choice)
+- Database: MySql
 
 ## Next Steps
 - Complete frontend features
